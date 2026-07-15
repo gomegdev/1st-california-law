@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body>
 
@@ -19,24 +19,11 @@
   </div>
 
   <header class="header">
+    <div class="header__overlay" aria-hidden="true"></div>
     <div class="container header__inner">
       <a class="header__logo" href="#">
         <img class="header__logo-img" src="assets/images/logo.png" alt="1st California Law Inc">
       </a>
-
-      <button
-        class="header__toggle"
-        type="button"
-        aria-label="Open menu"
-        aria-expanded="false"
-        aria-controls="main-nav"
-      >
-        <span class="header__toggle-bar"></span>
-        <span class="header__toggle-bar"></span>
-        <span class="header__toggle-bar"></span>
-      </button>
-
-      <div class="header__overlay" aria-hidden="true"></div>
 
       <nav class="header__nav" id="main-nav" aria-label="Main navigation" aria-hidden="false">
         <ul class="header__nav-list">
@@ -62,6 +49,18 @@
         </div>
         <a class="btn btn--primary header__btn" href="#contact">Schedule a Free Consultation</a>
       </div>
+
+      <button
+        class="header__toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+      </button>
     </div>
   </header>
 
@@ -327,6 +326,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>
